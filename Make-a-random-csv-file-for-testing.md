@@ -1,6 +1,6 @@
 Here is a script to make a random csv file for testing various scripts
 
-```
+```python
 import random
 
 # Generate random time and data
